@@ -39,7 +39,7 @@
   <a href="https://www.boss-studio.org">boss-studio</a>    full-time programmer    
   <a href="https://github.com/limneco">limneco</a>        founder             
   <a href="https://www.loopwrk.dev">loopwrk</a>        founder &amp; co-owner  
-  <a href="https://noctovo.com">noctovo</a>        qa · combat warriors
+  <a href="https://noctovo.com">noctovo</a>        ex QA for combat warriors
 </pre>
 
 </td></tr></table>
